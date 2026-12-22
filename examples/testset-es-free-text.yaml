@@ -1,0 +1,4 @@
+- {text: "prueba producto leche fin matcher", intent: ProductoMatcherPrueba, slots: {producto: leche}}
+- {text: "prueba producto empapaderas fin matcher", intent: ProductoMatcherPrueba, slots: {producto: empapaderas}}
+- {text: "pruea producto papaderas fin matcher", intent: ProductoMatcherPrueba, slots: {producto: papaderas}}
+- {text: "enciende la luz", intent: null}
