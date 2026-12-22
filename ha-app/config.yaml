@@ -1,14 +1,14 @@
 # The Home Assistant OS app: the same binary as the container image, with multilingual-e5-small in the image and
 # run as root (docs/ha-app.md). version must match a published tag of the image; the release steps bump it.
-name: ha-intent-matcher
-version: "0.5.0"
-slug: ha_intent_matcher
-description: Understands misheard and rephrased questions within your own custom sentences (Wyoming conversation agent)
-url: https://github.com/Mikael-Gustavsson/ha-intent-matcher
+name: ha-intent-matcher free-text test
+version: "0.5.1"
+slug: ha_intent_matcher_free_text
+description: Experimental free-text slot matching for read-only tests (Wyoming conversation agent)
+url: https://github.com/j-fuentes/ha-intent-matcher
 arch:
   - amd64
   - aarch64
-image: ghcr.io/mikael-gustavsson/ha-intent-matcher-app
+image: ghcr.io/j-fuentes/ha-intent-matcher-app
 stage: experimental
 init: false
 map:

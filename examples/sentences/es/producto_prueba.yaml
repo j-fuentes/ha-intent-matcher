@@ -1,0 +1,9 @@
+language: es
+intents:
+  ProductoMatcherPrueba:
+    data:
+      - sentences:
+          - "prueba producto {producto} fin matcher"
+        lists:
+          producto:
+            wildcard: true
